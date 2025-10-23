@@ -6,6 +6,7 @@
 //
 
 import UIKit
+import SampleFramework
 
 class ViewController: UIViewController {
 

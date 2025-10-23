@@ -6,8 +6,28 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		EC8C51822EA9F64C0007ED4D /* SampleFramework.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = EC8C51812EA9F64C0007ED4D /* SampleFramework.xcframework */; };
+		EC8C51832EA9F64C0007ED4D /* SampleFramework.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = EC8C51812EA9F64C0007ED4D /* SampleFramework.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		EC8C51842EA9F64C0007ED4D /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				EC8C51832EA9F64C0007ED4D /* SampleFramework.xcframework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		EC8C51682EA9F61B0007ED4D /* TakeInFramewrokApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TakeInFramewrokApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EC8C51812EA9F64C0007ED4D /* SampleFramework.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = SampleFramework.xcframework; path = ../../Frameworks/SampleFramework.xcframework; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -36,6 +56,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				EC8C51822EA9F64C0007ED4D /* SampleFramework.xcframework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -46,6 +67,7 @@
 			isa = PBXGroup;
 			children = (
 				EC8C516A2EA9F61B0007ED4D /* TakeInFramewrokApp */,
+				EC8C51802EA9F64C0007ED4D /* Frameworks */,
 				EC8C51692EA9F61B0007ED4D /* Products */,
 			);
 			sourceTree = "<group>";
@@ -58,6 +80,14 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		EC8C51802EA9F64C0007ED4D /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				EC8C51812EA9F64C0007ED4D /* SampleFramework.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -68,6 +98,7 @@
 				EC8C51642EA9F61B0007ED4D /* Sources */,
 				EC8C51652EA9F61B0007ED4D /* Frameworks */,
 				EC8C51662EA9F61B0007ED4D /* Resources */,
+				EC8C51842EA9F64C0007ED4D /* Embed Frameworks */,
 			);
 			buildRules = (
 			);
