@@ -1,0 +1,345 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "SampleFramework",
+    "printedName": "SampleFramework",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "SampleFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "OpenSampleFramework",
+        "printedName": "OpenSampleFramework",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "text",
+            "printedName": "text",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15SampleFramework04OpenaB0C4textSSvp",
+            "mangledName": "$s15SampleFramework04OpenaB0C4textSSvp",
+            "moduleName": "SampleFramework",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15SampleFramework04OpenaB0C4textSSvg",
+                "mangledName": "$s15SampleFramework04OpenaB0C4textSSvg",
+                "moduleName": "SampleFramework",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15SampleFramework04OpenaB0C4textSSvs",
+                "mangledName": "$s15SampleFramework04OpenaB0C4textSSvs",
+                "moduleName": "SampleFramework",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15SampleFramework04OpenaB0C4textSSvM",
+                "mangledName": "$s15SampleFramework04OpenaB0C4textSSvM",
+                "moduleName": "SampleFramework",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OpenSampleFramework",
+                "printedName": "SampleFramework.OpenSampleFramework",
+                "usr": "s:15SampleFramework04OpenaB0C"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:15SampleFramework04OpenaB0CACycfc",
+            "mangledName": "$s15SampleFramework04OpenaB0CACycfc",
+            "moduleName": "SampleFramework",
+            "implicit": true,
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:15SampleFramework04OpenaB0C",
+        "mangledName": "$s15SampleFramework04OpenaB0C",
+        "moduleName": "SampleFramework",
+        "isOpen": true,
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "hasMissingDesignatedInitializers": true,
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "SampleFramework",
+        "printedName": "SampleFramework",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "text",
+            "printedName": "text",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15SampleFrameworkAAV4textSSvp",
+            "mangledName": "$s15SampleFrameworkAAV4textSSvp",
+            "moduleName": "SampleFramework",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15SampleFrameworkAAV4textSSvg",
+                "mangledName": "$s15SampleFrameworkAAV4textSSvg",
+                "moduleName": "SampleFramework",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15SampleFrameworkAAV4textSSvs",
+                "mangledName": "$s15SampleFrameworkAAV4textSSvs",
+                "moduleName": "SampleFramework",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15SampleFrameworkAAV4textSSvM",
+                "mangledName": "$s15SampleFrameworkAAV4textSSvM",
+                "moduleName": "SampleFramework",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(text:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "SampleFramework",
+                "printedName": "SampleFramework.SampleFramework",
+                "usr": "s:15SampleFrameworkAAV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "hasDefaultArg": true,
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:15SampleFrameworkAAV4textABSS_tcfc",
+            "mangledName": "$s15SampleFrameworkAAV4textABSS_tcfc",
+            "moduleName": "SampleFramework",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "SampleFramework",
+                "printedName": "SampleFramework.SampleFramework",
+                "usr": "s:15SampleFrameworkAAV"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:15SampleFrameworkAAVABycfc",
+            "mangledName": "$s15SampleFrameworkAAVABycfc",
+            "moduleName": "SampleFramework",
+            "implicit": true,
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:15SampleFrameworkAAV",
+        "mangledName": "$s15SampleFrameworkAAV",
+        "moduleName": "SampleFramework",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/kurisuseima\/Git\/006-ios-framework-example\/SampleFramework\/SampleFramework\/SampleFramework.swift",
+      "kind": "StringLiteral",
+      "offset": 174,
+      "length": 15,
+      "value": "\"Hello, World!\""
+    },
+    {
+      "filePath": "\/Users\/kurisuseima\/Git\/006-ios-framework-example\/SampleFramework\/SampleFramework\/SampleFramework.swift",
+      "kind": "StringLiteral",
+      "offset": 247,
+      "length": 15,
+      "value": "\"Hello, World!\""
+    },
+    {
+      "filePath": "\/Users\/kurisuseima\/Git\/006-ios-framework-example\/SampleFramework\/SampleFramework\/SampleFramework.swift",
+      "kind": "IntegerLiteral",
+      "offset": 469,
+      "length": 1,
+      "value": "0"
+    }
+  ]
+}
